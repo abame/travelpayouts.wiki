@@ -1,0 +1,1 @@
+https://support.travelpayouts.com/hc/en-us/articles/217979518-Logos-for-Travelpayouts-Aviasales-and-Hotellook
